@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\OrderBookOBIPredictor.dir/objects.a
+C:\MinGW\bin\ar.exe qc CMakeFiles\OrderBookOBIPredictor.dir/objects.a @CMakeFiles\OrderBookOBIPredictor.dir\objects1.rsp
+C:\MinGW\bin\c++.exe -O3 -DNDEBUG -O3 -march=native -Wl,--whole-archive CMakeFiles\OrderBookOBIPredictor.dir/objects.a -Wl,--no-whole-archive -o bin\OrderBookOBIPredictor.exe -Wl,--out-implib,libOrderBookOBIPredictor.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\OrderBookOBIPredictor.dir\linkLibs.rsp
